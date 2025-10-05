@@ -1,0 +1,14 @@
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\bin\Debug\net10.0\ComunidadEducativa.exe
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\bin\Debug\net10.0\ComunidadEducativa.deps.json
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\bin\Debug\net10.0\ComunidadEducativa.runtimeconfig.json
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\bin\Debug\net10.0\ComunidadEducativa.dll
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\bin\Debug\net10.0\ComunidadEducativa.pdb
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\obj\Debug\net10.0\ComunidadEducativa.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\obj\Debug\net10.0\ComunidadEducativa.AssemblyInfoInputs.cache
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\obj\Debug\net10.0\ComunidadEducativa.AssemblyInfo.cs
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\obj\Debug\net10.0\ComunidadEducativa.csproj.CoreCompileInputs.cache
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\obj\Debug\net10.0\ComunidadEducativa.dll
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\obj\Debug\net10.0\refint\ComunidadEducativa.dll
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\obj\Debug\net10.0\ComunidadEducativa.pdb
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\obj\Debug\net10.0\ComunidadEducativa.genruntimeconfig.cache
+C:\Users\franc\OneDrive\Escritorio\Materias Itla\Programacion 2\ComunidadEducativa\obj\Debug\net10.0\ref\ComunidadEducativa.dll
